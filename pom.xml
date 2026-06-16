@@ -18,7 +18,7 @@
 
   <groupId>com.santander.pov</groupId>
   <artifactId>santander-pov-java</artifactId>
-  <version>1.2.3</version>            <!-- <== Harness reads this and tags the image with it -->
+  <version>1.2.4</version>            <!-- <== Harness reads this and tags the image with it -->
   <packaging>jar</packaging>
 
   <properties>
